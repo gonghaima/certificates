@@ -12,6 +12,7 @@ AICERTs, and LinkedIn Learning. Filterable, with PDF thumbnails.
 
 | Certificate | Issuer |
 | --- | --- |
+| [Agentic AI with LangChain and LangGraph](certs/Building_Agentic_AI_Systems_for_Developers/Agentic_AI_with_LangChain_and_LangGraph.pdf) ([verify](https://coursera.org/verify/RNIE50K76E19)) | IBM · Coursera |
 | [Develop Generative AI Applications: Get Started](certs/IBM-Develop-Generative-AI-Applications.pdf) | IBM · Coursera |
 | [AI Tools, Data, and Experience Design](certs/AI-Tools-Data-and-Experience-Design.pdf) | AICERTs · Coursera |
 | [Build RAG Applications: Get Started](certs/IBM-Build-RAG-Applications.pdf) | IBM · Coursera |
@@ -35,7 +36,6 @@ AICERTs, and LinkedIn Learning. Filterable, with PDF thumbnails.
 | [Machine Learning Operations (MLOps): Getting Started](certs/Machine-Learning-Operations-%28MLOps%29.pdf) | Google Cloud · Coursera |
 | [AI Foundations & Design Thinking](certs/AI-Foundations-Design-Thinking-Coursera.pdf) | AICERTs · Coursera |
 | [Microsoft Azure AI Essentials](certs/Microsoft/Microsoft_Azure_AI_Essentials.pdf) | Microsoft & LinkedIn Learning |
-| [Agentic AI with LangChain and LangGraph](certs/Building_Agentic_AI_Systems_for_Developers/Agentic_AI_with_LangChain_and_LangGraph.pdf) | IBM · Coursera |
 | [Introduction to Agent Skills](certs/Claude/certificate-ClaudeAgentSkills.pdf) | Anthropic |
 | [Claude with the Anthropic API](certs/Claude/certificate-Claude-API.pdf) ([verify](https://verify.skilljar.com/c/9oj4qrpkfonv)) | Anthropic |
 | [Introduction to Claude Cowork](certs/Claude/certificate-ClaudeCowork.pdf) | Anthropic |

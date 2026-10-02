@@ -126,9 +126,10 @@ const CERTS = [
     title: "Agentic AI with LangChain and LangGraph",
     issuer: "IBM · Coursera",
     category: "IBM",
-    recipient: "Xiangyu Dou",
-    date: "2026-06-07",
+    recipient: "Hai Gong",
+    date: "2026-10-02",
     file: "certs/Building_Agentic_AI_Systems_for_Developers/Agentic_AI_with_LangChain_and_LangGraph.pdf",
+    verify: "https://coursera.org/verify/RNIE50K76E19",
   },
   {
     title: "Build with AI: Autonomous Agents with LangChain and Hugging Face",
