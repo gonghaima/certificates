@@ -12,6 +12,7 @@ AICERTs, and LinkedIn Learning. Filterable, with PDF thumbnails.
 
 | Certificate | Issuer |
 | --- | --- |
+| [MLOps with Vertex AI: Model Evaluation](certs/Machine_Learning_Operations_with_Vertex_AI_Model_Evaluation.pdf) ([verify](https://coursera.org/verify/OHFFOXYFO03B)) | Google Cloud · Coursera |
 | [Agentic AI with LangChain and LangGraph](certs/Building_Agentic_AI_Systems_for_Developers/Agentic_AI_with_LangChain_and_LangGraph.pdf) ([verify](https://coursera.org/verify/RNIE50K76E19)) | IBM · Coursera |
 | [Develop Generative AI Applications: Get Started](certs/IBM-Develop-Generative-AI-Applications.pdf) | IBM · Coursera |
 | [AI Tools, Data, and Experience Design](certs/AI-Tools-Data-and-Experience-Design.pdf) | AICERTs · Coursera |
@@ -32,7 +33,6 @@ AICERTs, and LinkedIn Learning. Filterable, with PDF thumbnails.
 | [Hands-on AI: Building Agentic SaaS Workflows with AutoGen Studio](certs/Building_Agentic_AI_Systems_for_Developers/Handson_AI_Building_Agentic_SaaS_Workflows_with_AutoGen_Studio.pdf) | LinkedIn Learning |
 | [Build with AI: Creating AI Agents with OpenAI's Responses API](certs/Building_Agentic_AI_Systems_for_Developers/Creating_AI_Agents_with_OpenAIs_Responses_API.pdf) | LinkedIn Learning |
 | [Build with AI: Autonomous Agents with LangChain and Hugging Face](certs/AI_Autonomous_Agents_with_LangChain_and_Hugging_Face.pdf) | LinkedIn Learning |
-| [MLOps with Vertex AI: Model Evaluation](certs/Machine_Learning_Operations_with_Vertex_AI_Model_Evaluation.pdf) | Google Cloud · Coursera |
 | [Machine Learning Operations (MLOps): Getting Started](certs/Machine-Learning-Operations-%28MLOps%29.pdf) | Google Cloud · Coursera |
 | [AI Foundations & Design Thinking](certs/AI-Foundations-Design-Thinking-Coursera.pdf) | AICERTs · Coursera |
 | [Microsoft Azure AI Essentials](certs/Microsoft/Microsoft_Azure_AI_Essentials.pdf) | Microsoft & LinkedIn Learning |

@@ -110,9 +110,10 @@ const CERTS = [
     title: "MLOps with Vertex AI: Model Evaluation",
     issuer: "Google Cloud · Coursera",
     category: "Google Cloud",
-    recipient: "Hao Yao",
-    date: "2026-07-29",
+    recipient: "Hai Gong",
+    date: "2026-10-05",
     file: "certs/Machine_Learning_Operations_with_Vertex_AI_Model_Evaluation.pdf",
+    verify: "https://coursera.org/verify/OHFFOXYFO03B",
   },
   {
     title: "Generative AI Applications with Amazon Bedrock",
