@@ -59,6 +59,15 @@ const CERTS = [
     file: "certs/Microsoft/Microsoft_Azure_AI_Essentials.pdf",
   },
   {
+    title: "Build & Deploy AI Applications with Python & Flask",
+    issuer: "IBM · Coursera",
+    category: "IBM",
+    recipient: "Hai Gong",
+    date: "2026-11-05",
+    file: "certs/IBM-Build-&-Deploy-AI-Applications-with-Python-Flask.pdf",
+    verify: "https://coursera.org/verify/X7CS02RBPGTD",
+  },
+  {
     title: "Develop Generative AI Applications: Get Started",
     issuer: "IBM · Coursera",
     category: "IBM",

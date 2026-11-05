@@ -3,7 +3,7 @@
 [![View Live Gallery](https://img.shields.io/badge/View-Live%20Gallery-4c1d95?style=for-the-badge)](https://gonghaima.github.io/certificates/)
 
 A running collection of completed courses and certifications across AI agents, cloud platforms,
-and developer tooling. 30 certificates from Anthropic, Microsoft, IBM, Google Cloud, AWS,
+and developer tooling. 31 certificates from Anthropic, Microsoft, IBM, Google Cloud, AWS,
 AICERTs, and LinkedIn Learning. Filterable, with PDF thumbnails.
 
 [![Gallery preview](assets/demo/certificates-demo.gif)](https://gonghaima.github.io/certificates/)
@@ -12,6 +12,7 @@ AICERTs, and LinkedIn Learning. Filterable, with PDF thumbnails.
 
 | Certificate | Issuer |
 | --- | --- |
+| [Build & Deploy AI Applications with Python & Flask](certs/IBM-Build-%26-Deploy-AI-Applications-with-Python-Flask.pdf) ([verify](https://coursera.org/verify/X7CS02RBPGTD)) | IBM · Coursera |
 | [MLOps with Vertex AI: Model Evaluation](certs/Machine_Learning_Operations_with_Vertex_AI_Model_Evaluation.pdf) ([verify](https://coursera.org/verify/OHFFOXYFO03B)) | Google Cloud · Coursera |
 | [Agentic AI with LangChain and LangGraph](certs/Building_Agentic_AI_Systems_for_Developers/Agentic_AI_with_LangChain_and_LangGraph.pdf) ([verify](https://coursera.org/verify/RNIE50K76E19)) | IBM · Coursera |
 | [Develop Generative AI Applications: Get Started](certs/IBM-Develop-Generative-AI-Applications.pdf) | IBM · Coursera |
