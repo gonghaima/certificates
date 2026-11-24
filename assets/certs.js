@@ -59,6 +59,15 @@ const CERTS = [
     file: "certs/Microsoft/Microsoft_Azure_AI_Essentials.pdf",
   },
   {
+    title: "Machine Learning with Python: Build Real-World ML Models",
+    issuer: "IBM · Coursera",
+    category: "IBM",
+    recipient: "Hai Gong",
+    date: "2026-11-24",
+    file: "certs/IBM-Machine-Learning-with-Python-Build-Real-World-ML-Models.pdf",
+    verify: "https://coursera.org/verify/0KZ8MK9L1HCG",
+  },
+  {
     title: "Build & Deploy AI Applications with Python & Flask",
     issuer: "IBM · Coursera",
     category: "IBM",
