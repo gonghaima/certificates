@@ -59,6 +59,15 @@ const CERTS = [
     file: "certs/Microsoft/Microsoft_Azure_AI_Essentials.pdf",
   },
   {
+    title: "Gen AI Foundational Models for NLP & Language Understanding",
+    issuer: "IBM · Coursera",
+    category: "IBM",
+    recipient: "Hai Gong",
+    date: "2026-12-03",
+    file: "certs/IBM-Gen-AI-Foundational-Models-for-NLP-&-Language-Understanding.pdf",
+    verify: "https://coursera.org/verify/3UD2JGDQDTM7",
+  },
+  {
     title: "Machine Learning with Python: Build Real-World ML Models",
     issuer: "IBM · Coursera",
     category: "IBM",

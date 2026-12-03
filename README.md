@@ -3,7 +3,7 @@
 [![View Live Gallery](https://img.shields.io/badge/View-Live%20Gallery-4c1d95?style=for-the-badge)](https://gonghaima.github.io/certificates/)
 
 A running collection of completed courses and certifications across AI agents, cloud platforms,
-and developer tooling. 32 certificates from Anthropic, Microsoft, IBM, Google Cloud, AWS,
+and developer tooling. 33 certificates from Anthropic, Microsoft, IBM, Google Cloud, AWS,
 AICERTs, and LinkedIn Learning. Filterable, with PDF thumbnails.
 
 [![Gallery preview](assets/demo/certificates-demo.gif)](https://gonghaima.github.io/certificates/)
@@ -12,6 +12,7 @@ AICERTs, and LinkedIn Learning. Filterable, with PDF thumbnails.
 
 | Certificate | Issuer |
 | --- | --- |
+| [Gen AI Foundational Models for NLP & Language Understanding](certs/IBM-Gen-AI-Foundational-Models-for-NLP-%26-Language-Understanding.pdf) ([verify](https://coursera.org/verify/3UD2JGDQDTM7)) | IBM · Coursera |
 | [Machine Learning with Python: Build Real-World ML Models](certs/IBM-Machine-Learning-with-Python-Build-Real-World-ML-Models.pdf) ([verify](https://coursera.org/verify/0KZ8MK9L1HCG)) | IBM · Coursera |
 | [Build & Deploy AI Applications with Python & Flask](certs/IBM-Build-%26-Deploy-AI-Applications-with-Python-Flask.pdf) ([verify](https://coursera.org/verify/X7CS02RBPGTD)) | IBM · Coursera |
 | [MLOps with Vertex AI: Model Evaluation](certs/Machine_Learning_Operations_with_Vertex_AI_Model_Evaluation.pdf) ([verify](https://coursera.org/verify/OHFFOXYFO03B)) | Google Cloud · Coursera |
